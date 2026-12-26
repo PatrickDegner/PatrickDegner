@@ -1,38 +1,41 @@
-# Welcome to my Github!
+# Hi, I'm Patrick
 
-Since you've made the effort to stop by, I'd like to tell you a little about myself.
+Cloud & Data Engineer from Germany, building reliable data platforms,
+cloud-native infrastructure, and practical Python applications.
 
-As a passionate cloud / data engineer, I specialize in the development and implementation of scalable cloud solutions.
-My focus is on implementing cloud-native architectures, optimizing data pipelines and ensuring data quality.
+My main interests are data engineering, automation, Azure and Google Cloud,
+Docker, CI/CD, APIs, databases, and AI-powered tools.
 
-My passion for innovation drives me to always stay at the cutting edge of technological developments and develop new solutions.
-</br>
-</br>
+## Featured projects
 
-I like to work in the cloud.
-Unlimited compute and storage capacities. Nice!
+| Project | Description |
+| --- | --- |
+| [DiscordTranslator](https://github.com/PatrickDegner/DiscordTranslator) | AI-powered Discord translation across multilingual channels, threads, and private conversations. |
+| [EventTimer](https://github.com/PatrickDegner/EventTimer) | Discord bot for scheduling recurring and one-time events with reminders and a web dashboard. |
+| [DiscordOdinTimer](https://github.com/PatrickDegner/DiscordOdinTimer) | Discord bot for tracking boss spawn timers and schedules. |
+| [DevOps_GCP](https://github.com/PatrickDegner/DevOps_GCP) | DevOps CI/CD example on Google Cloud Platform with Kubernetes and GitHub Actions. |
+| [Its_Azure_Time_Full_ELT](https://github.com/PatrickDegner/Its_Azure_Time_Full_ELT) | Azure-based side project demonstrating a complete ELT workflow. |
+| [Azure_App_Service_Docker_CICD](https://github.com/PatrickDegner/Azure_App_Service_Docker_CICD) | Dockerized Python application with CI/CD deployment to Azure App Service. |
 
-Kinda sounds like a car-fanboy in data. Maybe im data driven? oO
+## Skills and tools
 
-</br>
+[![Python](https://skillicons.dev/icons?i=py)](https://www.python.org/)
+[![Azure](https://skillicons.dev/icons?i=azure)](https://azure.microsoft.com/)
+[![Google Cloud](https://skillicons.dev/icons?i=gcp)](https://cloud.google.com/)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub Actions](https://skillicons.dev/icons?i=githubactions)](https://github.com/features/actions)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
+[![PowerShell](https://skillicons.dev/icons?i=powershell)](https://learn.microsoft.com/powershell/)
+[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
 
-- 👀 I’m interested in Data Engineering, Cloud Platforms, Star Wars and Assassins Creed
-- 🌱 I’m currently learning another Tool or Technology
-- ⚡ My hobbies are Music, gaming, cooking and eating ;)
+## Beyond technology
 
-</br>
+- Star Wars and Assassin's Creed
+- Gaming and music
+- Cooking and trying new food
 
-## Some of my Skills and Tools:
+## GitHub activity
 
-[![My Skills](https://skillicons.dev/icons?i=py,bash,azure,docker,fastapi,git,githubactions,postgres,powershell,vscode,sqlite,mysql)]([https://skillicons.dev](https://github.com/PatrickDegner))
-
-</br>
-
-## What do i code with?
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickDegner&layout=compact)](https://github.com/PatrickDegner)
-
-
-<!---
-PatrickDegner/PatrickDegner is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickDegner&layout=compact&hide_border=true)](https://github.com/PatrickDegner)
