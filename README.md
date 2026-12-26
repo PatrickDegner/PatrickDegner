@@ -8,8 +8,10 @@ automating cloud infrastructure, and turning ideas into useful applications.
 ## What I work with
 
 - **Languages:** Python, SQL, PowerShell, Bash
-- **Cloud & data:** Azure, Google Cloud, Databricks, PostgreSQL, SQLite
-- **Building & shipping:** Terraform, Docker, Kubernetes, FastAPI, GitHub Actions
+- **Cloud & data:** Azure, Google Cloud, Snowflake, Databricks, Azure Data Factory,
+  Kafka, PostgreSQL, SQLite
+- **Building & shipping:** Terraform, Ansible, Docker, Kubernetes, FastAPI,
+  GitHub Actions, Bitbucket Pipelines, Cloud Build
 
 ## Projects
 
