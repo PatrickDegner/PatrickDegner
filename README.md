@@ -9,11 +9,16 @@ automating cloud infrastructure, and turning ideas into useful applications.
 
 - **Languages:** Python, SQL, PowerShell, Bash
 - **Cloud & data:** Azure, Google Cloud, Snowflake, Databricks, Azure Data Factory,
-  Kafka, PostgreSQL, SQLite
+  Kafka
 - **Building & shipping:** Terraform, Ansible, Docker, Kubernetes, FastAPI,
   GitHub Actions, Bitbucket Pipelines, Cloud Build
 
 ## Projects
+
+### Apps for Discord communities
+
+- **[Discord Translator](https://github.com/PatrickDegner/DiscordTranslator)** — Bring multilingual conversations together with AI-powered translation.
+- **[Event Timer](https://github.com/PatrickDegner/EventTimer)** — Schedule events and reminders for Discord, with a web dashboard.
 
 ### Cloud, data & DevOps
 
@@ -21,11 +26,6 @@ automating cloud infrastructure, and turning ideas into useful applications.
 - **[Event-driven database ingestion](https://github.com/PatrickDegner/Azure_Event_Driven_Database_Ingestion)** — Load data into Azure SQL using Blob Storage, Event Grid, and Logic Apps.
 - **[DevOps on GCP](https://github.com/PatrickDegner/DevOps_GCP)** — A FastAPI app deployed to Kubernetes with Terraform and GitHub Actions.
 - **[Azure App Service CI/CD](https://github.com/PatrickDegner/Azure_App_Service_Docker_CICD)** — Build, test, and deploy a Dockerized Python app to Azure App Service.
-
-### Apps for Discord communities
-
-- **[Discord Translator](https://github.com/PatrickDegner/DiscordTranslator)** — Bring multilingual conversations together with AI-powered translation.
-- **[Event Timer](https://github.com/PatrickDegner/EventTimer)** — Schedule events and reminders for Discord, with a web dashboard.
 
 Away from the keyboard: gaming, music, cooking, Star Wars, and Assassin's Creed.
 
