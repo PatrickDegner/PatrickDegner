@@ -1,38 +1,32 @@
-# Welcome to my Github!
+# Hi, I'm Patrick 👋
 
-Since you've made the effort to stop by, I'd like to tell you a little about myself.
+**Cloud & Data Engineer** from Germany. I enjoy building data pipelines,
+automating cloud infrastructure, and turning ideas into useful applications.
 
-As a passionate cloud / data engineer, I specialize in the development and implementation of scalable cloud solutions.
-My focus is on implementing cloud-native architectures, optimizing data pipelines and ensuring data quality.
+> A bit of Python here, a bit of SQL there — and plenty of cloud in between.
 
-My passion for innovation drives me to always stay at the cutting edge of technological developments and develop new solutions.
-</br>
-</br>
+## What I work with
 
-I like to work in the cloud.
-Unlimited compute and storage capacities. Nice!
+- **Languages:** Python, SQL, PowerShell, Bash
+- **Cloud & data:** Azure, Google Cloud, Snowflake, Databricks, Azure Data Factory,
+  Kafka
+- **Building & shipping:** Terraform, Ansible, Docker, Kubernetes, FastAPI,
+  GitHub Actions, Bitbucket Pipelines, Cloud Build
 
-Kinda sounds like a car-fanboy in data. Maybe im data driven? oO
+## Projects
 
-</br>
+### Apps for Discord communities
 
-- 👀 I’m interested in Data Engineering, Cloud Platforms, Star Wars and Assassins Creed
-- 🌱 I’m currently learning another Tool or Technology
-- ⚡ My hobbies are Music, gaming, cooking and eating ;)
+- **[Discord Translator](https://github.com/PatrickDegner/DiscordTranslator)** — Bring multilingual conversations together with AI-powered translation.
+- **[Event Timer](https://github.com/PatrickDegner/EventTimer)** — Schedule events and reminders for Discord, with a web dashboard.
 
-</br>
+### Cloud, data & DevOps
 
-## Some of my Skills and Tools:
+- **[It's Azure Time — Full ELT](https://github.com/PatrickDegner/Its_Azure_Time_Full_ELT)** — A Steam games data pipeline using Azure Data Lake, Data Factory, and Databricks.
+- **[Event-driven database ingestion](https://github.com/PatrickDegner/Azure_Event_Driven_Database_Ingestion)** — Load data into Azure SQL using Blob Storage, Event Grid, and Logic Apps.
+- **[DevOps on GCP](https://github.com/PatrickDegner/DevOps_GCP)** — A FastAPI app deployed to Kubernetes with Terraform and GitHub Actions.
+- **[Azure App Service CI/CD](https://github.com/PatrickDegner/Azure_App_Service_Docker_CICD)** — Build, test, and deploy a Dockerized Python app to Azure App Service.
 
-[![My Skills](https://skillicons.dev/icons?i=py,bash,azure,docker,fastapi,git,githubactions,postgres,powershell,vscode,sqlite,mysql)]([https://skillicons.dev](https://github.com/PatrickDegner))
+Away from the keyboard: gaming, music, cooking, Star Wars, and Assassin's Creed.
 
-</br>
-
-## What do i code with?
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickDegner&layout=compact)](https://github.com/PatrickDegner)
-
-
-<!---
-PatrickDegner/PatrickDegner is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Explore all repositories →](https://github.com/PatrickDegner?tab=repositories)
