@@ -17,7 +17,6 @@ automating cloud infrastructure, and turning ideas into useful applications.
 
 ### Apps for Discord communities
 
-- **[Discord Translator](https://github.com/PatrickDegner/DiscordTranslator)** — Bring multilingual conversations together with AI-powered translation.
 - **[Event Timer](https://github.com/PatrickDegner/EventTimer)** — Schedule events and reminders for Discord, with a web dashboard.
 
 ### Cloud, data & DevOps
